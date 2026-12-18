@@ -10,8 +10,8 @@ items:
   descendants_targets: []
   path: "/pages/ecole"
   file: content/fr/pages/ecole/_index.html
-- title: Formation
-  slug: formation
+- title: Étudier
+  slug: etudier
   target: "/formation/"
   kind: page
   new_tab: false
