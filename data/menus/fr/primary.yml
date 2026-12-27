@@ -1,6 +1,15 @@
 ---
 title: Menu principal
 items:
+- title: Formations
+  slug: formations
+  target: "/formation/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/programs"
+  file: content/fr/programs/_index.html
 - title: École
   slug: ecole
   target: "/ecole/"
@@ -10,17 +19,8 @@ items:
   descendants_targets: []
   path: "/pages/ecole"
   file: content/fr/pages/ecole/_index.html
-- title: Étudier
-  slug: etudier
-  target: "/formation/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/programs"
-  file: content/fr/programs/_index.html
-- title: Actions
-  slug: actions
+- title: Recherche-Action
+  slug: recherche-action
   target: "/actions/"
   kind: page
   new_tab: false
