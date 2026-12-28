@@ -8,4 +8,11 @@ items:
   new_tab: true
   children: []
   descendants_targets: []
+- title: Espace apprenant
+  slug: espace-apprenant
+  target: https://institutd.dokidocs.com
+  kind: url
+  new_tab: true
+  children: []
+  descendants_targets: []
 
