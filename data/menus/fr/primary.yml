@@ -1,6 +1,23 @@
 ---
 title: Menu principal
 items:
+- title: L'école
+  slug: l-ecole
+  target: ''
+  kind: blank
+  new_tab: false
+  children:
+  - title: Philosophie et pédagogie
+    slug: philosophie-et-pedagogie
+    target: "/ecole/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/ecole"
+    file: content/fr/pages/ecole/_index.html
+  descendants_targets:
+  - "/ecole/"
 - title: Formations
   slug: formations
   target: "/formation/"
@@ -10,15 +27,6 @@ items:
   descendants_targets: []
   path: "/programs"
   file: content/fr/programs/_index.html
-- title: École
-  slug: ecole
-  target: "/ecole/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/pages/ecole"
-  file: content/fr/pages/ecole/_index.html
 - title: Recherche-Action
   slug: recherche-action
   target: "/actions/"
@@ -46,4 +54,13 @@ items:
   descendants_targets: []
   path: "/events"
   file: content/fr/events/_index.html
+- title: Équipe
+  slug: equipe
+  target: "/equipe/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/persons"
+  file: content/fr/persons/_index.html
 
