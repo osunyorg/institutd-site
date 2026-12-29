@@ -16,8 +16,18 @@ items:
     descendants_targets: []
     path: "/pages/ecole"
     file: content/fr/pages/ecole/_index.html
+  - title: Équipe pédagogique
+    slug: equipe-pedagogique
+    target: "/equipe/equipe-pedagogique/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/teachers"
+    file: content/fr/teachers/_index.html
   descendants_targets:
   - "/ecole/"
+  - "/equipe/equipe-pedagogique/"
 - title: Formations
   slug: formations
   target: "/formation/"
@@ -54,13 +64,4 @@ items:
   descendants_targets: []
   path: "/events"
   file: content/fr/events/_index.html
-- title: Équipe
-  slug: equipe
-  target: "/equipe/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/persons"
-  file: content/fr/persons/_index.html
 
